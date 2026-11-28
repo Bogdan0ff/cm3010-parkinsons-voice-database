@@ -1,0 +1,16 @@
+{
+  "name": "parkinsons-db-explorer",
+  "version": "1.0.0",
+  "description": "Web application for exploring Parkinson's disease voice analysis database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["parkinson", "database", "voice-analysis"],
+  "author": "Ben Laclemence",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.0",
+    "mysql2": "^3.6.0"
+  }
+}
